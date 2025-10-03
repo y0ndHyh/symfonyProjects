@@ -1,3 +1,41 @@
 body {
-    background-color: skyblue;
+    font-family: Arial, sans-serif;
+
+    text-align: center;
 }
+
+
+label{
+    margin-right: 15px;
+}
+.table-container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 50vh;       
+}
+
+table {
+    width: auto; 
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px 15px;
+    border: 1px solid #fff;
+}
+
+th {
+    background-color: #555;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+    
